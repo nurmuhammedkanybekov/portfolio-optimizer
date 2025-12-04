@@ -1,0 +1,14 @@
+# Java
+target/
+*.class
+
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# Database & Generated Files
+*.db
+*.png
+.DS_Store
+.vscode/
