@@ -72,16 +72,4 @@ Upon successful execution, the system provides:
 2.  **Visual Artifact:** An `efficient_frontier.png` file generated in the scripts directory, plotting volatility against expected returns.
 
 ## Author
-**Nurmuhammed**
-Java Developer & Data Analyst
-````
-
-### Final Step: Push to GitHub
-
-Don't forget to push this documentation to your repository to finalize the project:
-
-```bash
-git add README.md
-git commit -m "Update documentation to professional standard"
-git push
-```
+Nurmuhammed
